@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# personal data and run logs never enter the repository
+data/*.json
+data/*.csv
+!data/.gitkeep
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

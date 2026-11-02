@@ -1,0 +1,7 @@
+# Core: needed for the offline demo, the tests and the figures.
+Pillow>=10.0
+numpy>=1.24
+
+# Live mode only.  The demo and the test suite run without these.
+opencv-python>=4.8
+pyserial>=3.5

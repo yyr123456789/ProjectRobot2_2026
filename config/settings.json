@@ -1,0 +1,15 @@
+{
+  "camera_index": 0,
+  "camera_mode": "auto",
+  "detector": "auto",
+  "recogniser": "auto",
+  "threshold": 0.70,
+  "cooldown_seconds": 2.5,
+  "hold_seconds": 1.2,
+  "drive_burst_seconds": 0.7,
+  "vault_path": "data/vault.json",
+  "passphrase": "change-me-in-production",
+  "serial_port": "",
+  "transport": "auto",
+  "log_csv": "data/session_log.csv"
+}
