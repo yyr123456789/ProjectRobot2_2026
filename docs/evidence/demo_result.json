@@ -1,0 +1,213 @@
+{
+  "rows": [
+    [
+      1,
+      "Alice Chen",
+      "unknown",
+      0.9341742992401123,
+      "1/1",
+      "deny",
+      "x"
+    ],
+    [
+      2,
+      "Alice Chen",
+      "unknown",
+      0.9287434816360474,
+      "2/2",
+      "deny",
+      "x"
+    ],
+    [
+      3,
+      "Alice Chen",
+      "Alice Chen",
+      0.9112673203150431,
+      "3/3",
+      "grant",
+      "1"
+    ],
+    [
+      4,
+      "Alice Chen",
+      "Alice Chen",
+      0.9168297052383423,
+      "4/4",
+      "suppressed",
+      "1"
+    ],
+    [
+      5,
+      "Alice Chen",
+      "Alice Chen",
+      0.9081638813018799,
+      "5/5",
+      "suppressed",
+      "1"
+    ],
+    [
+      6,
+      "Alice Chen",
+      "Alice Chen",
+      0.8758362531661987,
+      "5/5",
+      "grant",
+      "1"
+    ],
+    [
+      7,
+      "Ben Okafor",
+      "unknown",
+      0.7652106881141663,
+      "1/5",
+      "deny",
+      "x"
+    ],
+    [
+      8,
+      "Ben Okafor",
+      "unknown",
+      0.9068304300308228,
+      "2/5",
+      "deny",
+      "x"
+    ],
+    [
+      9,
+      "Ben Okafor",
+      "Ben Okafor",
+      0.8292810916900635,
+      "3/5",
+      "grant",
+      "2"
+    ],
+    [
+      10,
+      "Ben Okafor",
+      "Ben Okafor",
+      0.8472181707620621,
+      "4/5",
+      "suppressed",
+      "2"
+    ],
+    [
+      11,
+      "stranger",
+      "unknown",
+      0.19701366126537323,
+      "0/5",
+      "deny",
+      "x"
+    ],
+    [
+      12,
+      "stranger",
+      "unknown",
+      0.5363796949386597,
+      "0/5",
+      "deny",
+      "x"
+    ],
+    [
+      13,
+      "stranger",
+      "unknown",
+      0.1976543515920639,
+      "0/5",
+      "deny",
+      "x"
+    ],
+    [
+      14,
+      "Chloe Martin",
+      "unknown",
+      0.8241564035415649,
+      "1/5",
+      "deny",
+      "x"
+    ],
+    [
+      15,
+      "Chloe Martin",
+      "unknown",
+      0.946805477142334,
+      "2/5",
+      "deny",
+      "x"
+    ],
+    [
+      16,
+      "Chloe Martin",
+      "Chloe Martin",
+      0.9008837143580118,
+      "3/5",
+      "grant",
+      "3"
+    ],
+    [
+      17,
+      "Chloe Martin",
+      "Chloe Martin",
+      0.9008894264698029,
+      "4/5",
+      "suppressed",
+      "3"
+    ],
+    [
+      18,
+      "stranger",
+      "unknown",
+      0.4270877540111542,
+      "0/5",
+      "deny",
+      "x"
+    ],
+    [
+      19,
+      "stranger",
+      "unknown",
+      0.66025710105896,
+      "0/5",
+      "deny",
+      "x"
+    ],
+    [
+      20,
+      "Alice Chen",
+      "unknown",
+      0.8931757211685181,
+      "1/5",
+      "deny",
+      "x"
+    ],
+    [
+      21,
+      "Alice Chen",
+      "unknown",
+      0.7777796387672424,
+      "2/5",
+      "deny",
+      "x"
+    ],
+    [
+      22,
+      "Alice Chen",
+      "Alice Chen",
+      0.868328313032786,
+      "3/5",
+      "grant",
+      "1"
+    ]
+  ],
+  "stats": {
+    "frames": 22,
+    "faces": 22,
+    "matched": 5,
+    "unknown": 13,
+    "rejected": 4
+  },
+  "grants": 5,
+  "denies": 13,
+  "wrong_grants": 0,
+  "threshold": 0.7
+}

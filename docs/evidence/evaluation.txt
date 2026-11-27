@@ -1,0 +1,12 @@
+subject          n  own score  runner-up   margin
+Alice Chen      12      0.872     -0.293    1.195
+Ben Okafor      12      0.807     -0.216    1.084
+Chloe Martin    12      0.919     -0.259    1.262
+
+genuine  : mean 0.858  min 0.699  max 0.965
+impostor : mean 0.362  min 0.026  max 0.670
+threshold 0.60: false-accept 12.5%   false-reject  0.0%
+threshold 0.65: false-accept  4.2%   false-reject  0.0%
+threshold 0.70: false-accept  0.0%   false-reject  2.8%
+threshold 0.75: false-accept  0.0%   false-reject 11.1%
+threshold 0.80: false-accept  0.0%   false-reject 16.7%
