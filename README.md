@@ -39,7 +39,7 @@ pip install -r requirements.txt          # optional: opencv for live mode
 
 python -m facegate demo                   # offline end-to-end demonstration
 python -m facegate demo --evidence        # ... and write the report figures
-python -m unittest discover -s tests -v   # 46 tests
+python -m unittest discover -s tests -v   # 47 tests
 ```
 
 Live mode with a webcam and a micro:bit:
@@ -61,7 +61,7 @@ python -m facegate run --transport repl --port COM5
 ```
 facegate/            Python package (protocol, vision, security, robot, CLI)
 firmware/microbit/   MicroPython for the board (main, protocol, LED, motors)
-tests/               46 unit tests, no hardware required
+tests/               47 unit tests, no hardware required
 tools/               evaluation, environment check, figure capture
 docs/                vision, backlog, sprint records, architecture, protocol
 config/              settings.json

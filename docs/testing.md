@@ -1,6 +1,6 @@
 # Testing
 
-46 unit tests, no camera and no micro:bit required.
+47 unit tests, no camera and no micro:bit required.
 
 ```bash
 python -m unittest discover -s tests -v
@@ -12,7 +12,7 @@ python -m unittest discover -s tests -v
 |-----------|-------|--------|
 | `test_protocol.py` | 11 | CRC vector, round trip, corruption, truncation, bad op, sanitising |
 | `test_security.py` | 16 | hash determinism, salt, tamper, sealing, vault persistence, wrong passphrase |
-| `test_recognizer.py` | 6 | descriptor shape, illumination invariance, accuracy, stranger rejection, save/load |
+| `test_recognizer.py` | 7 | descriptor shape, illumination invariance, accuracy, stranger rejection, sequence test, save/load |
 | `test_robot.py` | 13 | grant, deny, cooldown, hold expiry, retry, voting rules |
 
 ## Requirement traceability
