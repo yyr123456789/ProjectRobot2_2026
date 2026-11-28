@@ -1,0 +1,43 @@
+FaceGate demo - offline simulation of the micro:bit robot
+==============================================================================
+vault      : data/demo_vault.json (3 identities)
+recogniser : template-cosine  threshold=0.70
+
+Enrolled identities (only hashes are stored, never images):
+  id  name           digit  samples  face hash (first 32 hex)
+   1  Alice Chen         1        8  4eb56d249b8dfee4fb7cf33f9e28858b
+   2  Ben Okafor         2        8  3190109dd23e92c1f550562c0060616e
+   3  Chloe Martin       3        8  303efaa36d42535efefa877d4135666a
+
+  #  truth         raw            score    run  decision   LED   
+--------------------------------------------------------------------------------------
+  1  Alice Chen    Alice Chen     0.934    1/1  deny       x     
+  2  Alice Chen    Alice Chen     0.929    2/2  deny       x     
+  3  Alice Chen    Alice Chen     0.871    3/3  grant      1     
+    saved .\docs\figures\fig_live_grant.png
+  4  Alice Chen    Alice Chen     0.934    4/4  suppressed 1     
+  5  Alice Chen    Alice Chen     0.874    5/5  suppressed 1     
+  6  Alice Chen    Alice Chen     0.773    5/5  grant      1     
+  7  Ben Okafor    Ben Okafor     0.765    1/5  deny       x     
+  8  Ben Okafor    Ben Okafor     0.907    2/5  deny       x     
+  9  Ben Okafor    Ben Okafor     0.816    3/5  grant      2     
+ 10  Ben Okafor    Ben Okafor     0.901    4/5  suppressed 2     
+ 11  stranger      unknown        0.197    0/5  deny       x     
+    saved .\docs\figures\fig_live_deny.png
+ 12  stranger      unknown        0.536    0/5  deny       x     
+ 13  stranger      unknown        0.198    0/5  deny       x     
+ 14  Chloe Martin  Chloe Martin   0.824    1/5  deny       x     
+ 15  Chloe Martin  Chloe Martin   0.947    2/5  deny       x     
+ 16  Chloe Martin  Chloe Martin   0.932    3/5  grant      3     
+ 17  Chloe Martin  Chloe Martin   0.901    4/5  suppressed 3     
+ 18  stranger      unknown        0.427    0/5  deny       x     
+ 19  stranger      unknown        0.660    0/5  deny       x     
+ 20  Alice Chen    Alice Chen     0.893    1/5  deny       x     
+ 21  Alice Chen    Alice Chen     0.778    2/5  deny       x     
+ 22  Alice Chen    Alice Chen     0.934    3/5  grant      1     
+--------------------------------------------------------------------------------------
+frames=22  faces=22  matched=5  unknown=13  suppressed=4
+transport: mock  frames sent: 44  display now: 1  motors: forward
+
+access decisions: 5 grant(s), 13 deny(ies), 5/5 correct (100.0% precision)
+wrote docs/evidence/demo_result.json
